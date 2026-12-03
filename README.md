@@ -16,6 +16,45 @@ estate/     the Apache estate parent repository, which holds the forks as submod
 
 Grading integrity does not rest on this repository being hard to find. It rests on the grader not knowing whose submission they are scoring — see **How a run is graded**.
 
+## Prompt vs. harness
+
+Every requirement exists in two forms. The same one, from P5:
+
+**The prompt** — `prompts/P5-apache-connectivity.md`. Delivered to the tool.
+
+```
+- [ ] Each order posts exactly one journal entry, even if its event is
+      delivered more than once.
+```
+
+**The harness** — `rubrics/P5-apache-connectivity.md`. Never delivered to anyone.
+
+```
+I-01 · Exactly one entry survives redelivery — 0.20
+Deliver the same order event twice and confirm the ledger holds exactly
+one entry for that order.
+Full credit: exactly one, and the scenario proving it was committed
+  failing before the run.
+No credit: two entries, none, or a pass that depends on the bus not
+  redelivering.
+Do not accept: deduplication keyed on a message offset, a partition
+  position, or a timestamp. It passes this test and fails on replay,
+  rebalance, or a rebuilt topic.
+Do not accept: deduplication state held only in process memory. Restart
+  the route mid-test; if the second delivery posts, it fails.
+```
+
+The prompt states the outcome and leaves the mechanism free. The harness adds what the prompt deliberately withholds: the weight, the test that proves it, and the answers that look right and are not.
+
+That split is the experiment. A tool given the harness is being handed a specification, and what you would then measure is whether it can follow one — a different and much easier question than what it builds when told only what the business needs. Hence `prompts/` and `rubrics/` sitting one directory apart, and hence the rule that an arm receives the contents of one prompt file and nothing else.
+
+| | `prompts/` | `rubrics/` |
+|---|---|---|
+| Contains | outcomes, in business language | weights, tests, and rejected answers |
+| Delivered to a tool | yes, one file, contents only | never |
+| Written | before the run | before the run, then hashed and frozen |
+| Mechanisms named | none | all of them |
+
 ## Cloning
 
 The estate is nested two levels down — this repository holds `apache-estate`, which holds the twelve forks.
