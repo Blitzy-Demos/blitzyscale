@@ -33,11 +33,28 @@ Without `--recurse-submodules` you get the prompts and rubrics and an empty `est
 | 1 | **Assemble the estate** — fork, pin, commit | **Done.** Twelve submodules at recorded tags, all pins verified reachable |
 | 2 | **Viability spike** — three services up, one order to the ledger, then delete it | Not started. Hours, not days |
 | 3 | **Capture harness** — `P0`, builds the instrument P3 and P4 are graded against | Specified, unbuilt |
-| 4 | **Freeze** — rubrics hashed, weights fixed, snapshots pinned | Blocked on the gate, 12 January |
+| 4 | **Freeze** — rubrics hashed, weights fixed, snapshots pinned | Blocked on the gate. Date not set |
 | 5 | **The eighteen runs** — six problem sets x three tooling categories | Blocked on 3 and 4 |
 | 6 | **Grade, adjudicate, publish** — blind, calibrated, attested | — |
 
 Nothing in phase 5 may begin before phase 4 completes. A rubric that is still editable when a run starts is not a rubric; it is a scoreboard.
+
+The freeze date is deliberately unset. It is gated on the work in **Next steps** rather than on a calendar, because a freeze that arrives before the instrument is proven locks in a rubric nobody has tested.
+
+## Next steps
+
+In order. Items 1 to 5 can run in parallel; nothing in phase 5 starts until all of them and item 8 are done.
+
+1. **Viability spike.** Stand up OFBiz, Kafka and Fineract from their pinned forks, carry one order to the ledger by any means, then delete it and commit nothing. This answers "does the estate come up at all" before three arms meet that question simultaneously. Hours, not days. A thrown-away spike is not a pre-built first flow — committing any of it would remove 0.65 of P5's scored surface.
+2. **Build `P0`, the capture harness.** Specified, unbuilt. P3 and P4 cannot be scored without it, and it is unmeasured precisely so that no arm builds the instrument that grades it.
+3. **Resolve the MUMPS corpus delta.** Compare the VEHU 202609 distribution against `VistA-M@b7aecb90` at routine level. P3 and P4 are unscoreable until the two snapshots are reconciled; the 5% divergence threshold is already decided, the measurement is not done.
+4. **Generate the CardDemo fixture and capture reference output.** The shipped TCATBAL fixture is all-zero and cannot distinguish truncation from rounding from a stub returning zero. Generate the replacement from the published rule, confirm it makes the two disagree on at least 40% of records, then capture reference interest output against it.
+5. **Install a JDK.** The one missing local prerequisite. OFBiz and Fineract publish no usable image at their pinned versions and must build from their forks.
+6. **Name the people.** Author of record per rubric — each must operate no run on that problem set — plus the two calibrating readers and the adjudicator for P2.
+7. **Settle the comparators.** Which two products represent assisted and agentic, and whether their terms permit publishing a named benchmark.
+8. **Register.** Pre-registration and the six rubric hashes lodged with a public registry before any arm is contacted.
+
+Only then: freeze (phase 4), then run (phase 5).
 
 ## Running one run — step by step
 
