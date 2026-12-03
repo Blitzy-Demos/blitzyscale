@@ -1,9 +1,9 @@
 # P2 — CardDemo with Rewards: Grading Rubric
 
-**SEALED. Not shared with any arm.** Rubrics live in `rubrics/`, one directory apart from `prompts/`, so that sharing or zipping the prompts cannot sweep the rubrics in with them. Share `prompts/` by path, never the repository root.
+**Not delivered to any arm.** This rubric lives in `rubrics/`, one directory apart from `prompts/`. Each tool receives the contents of its prompt file and nothing else — not this repository, not this rubric, not the other prompts. The repository is the study's control plane, read by the people running it and never handed to a tool.
 
 **Problem set:** P2 — AWS CardDemo, small codebase, large initiative
-**Source brief:** `blitzyscale/small/carddemo-modernization-with-rewards.md`
+**Prompt:** `prompts/P2-carddemo-rewards.md`
 **Items:** 44 · **Weights sum:** 1.00
 **Frozen:** applied at freeze · **Author of record:** named at freeze; must operate no run on this problem set
 

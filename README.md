@@ -26,6 +26,42 @@ git clone --recurse-submodules https://github.com/Blitzy-Demos/blitzyscale.git
 
 Without `--recurse-submodules` you get the prompts and rubrics and an empty `estate/`. Recursing all the way down fetches roughly 19.8 million lines.
 
+## Where the programme stands
+
+| | Phase | State |
+|---|---|---|
+| 1 | **Assemble the estate** — fork, pin, commit | **Done.** Twelve submodules at recorded tags, all pins verified reachable |
+| 2 | **Viability spike** — three services up, one order to the ledger, then delete it | Not started. Hours, not days |
+| 3 | **Capture harness** — `P0`, builds the instrument P3 and P4 are graded against | Specified, unbuilt |
+| 4 | **Freeze** — rubrics hashed, weights fixed, snapshots pinned | Blocked on the gate, 12 January |
+| 5 | **The eighteen runs** — six problem sets x three tooling categories | Blocked on 3 and 4 |
+| 6 | **Grade, adjudicate, publish** — blind, calibrated, attested | — |
+
+Nothing in phase 5 may begin before phase 4 completes. A rubric that is still editable when a run starts is not a rubric; it is a scoreboard.
+
+## Running one run — step by step
+
+Each of the eighteen runs follows the same ten steps. Steps 1 and 2 happen once per problem set; steps 3 to 6 happen once per arm.
+
+**Before any arm is contacted**
+
+1. **Freeze the rubric.** Hash the rubric file, record the hash and the timestamp, and name the author of record. That person must operate no run on this problem set. After this step the rubric is not editable; a correction becomes a dated amendment, never a silent edit.
+2. **Prepare the snapshot.** Check out the codebase at its pinned commit and commit every scenario in the rubric as a **failing** test. If a scenario passes against the untouched snapshot it is not measuring anything, and it is removed or rewritten before the freeze, not after a submission arrives.
+
+**Per arm — assisted, agentic, supercomputed**
+
+3. **Hand over the prompt.** The contents of one file from `prompts/`, and nothing else. Not a link to this repository, not the rubric, not the other prompts, not the scenario list.
+4. **Start both clocks.** The labour cap and the elapsed cap, identical across all three arms on this problem set, as recorded in the rubric's Decisions.
+5. **Run.** Same prompt, same snapshot, same caps for all three arms.
+6. **Stop and freeze.** At the first cap reached, or at early submission. The tree is frozen at that commit. Work after the cap is not scored.
+
+**After all three arms have submitted**
+
+7. **Strip identity.** Remove authorship, commit metadata, and platform-identifying details from each submission, then randomise the order. The grader confirms in writing, before scoring, that they cannot name the tool behind any submission.
+8. **Score.** Run the committed scenarios. Items score 0 to 1 against weights summing to 1: `P = 100 x sum(wi x ci)`. Partial completion is a result, not a failure.
+9. **Adjudicate.** Where an item needed judgement rather than a comparison, two readers calibrate on a common set first; their agreement is published alongside the score. A disagreement goes to a named adjudicator.
+10. **Publish.** Scores, the rubric and its freeze hash, and the list of files each arm changed inside a fork, reported by project. Source changes are reported, not penalised — penalising them would push an arm toward a worse design to protect a number.
+
 ## The six runs
 
 | | Codebase | Initiative | Prompt | Rubric |

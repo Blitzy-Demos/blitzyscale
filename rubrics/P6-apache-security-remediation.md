@@ -1,9 +1,9 @@
 # P6 — Apache Estate Security Remediation: Grading Rubric
 
-**SEALED. Not shared with any arm.** Rubrics live in `rubrics/`, one directory apart from `prompts/`, so that sharing or zipping the prompts cannot sweep the rubrics in with them. Share `prompts/` by path, never the repository root.
+**Not delivered to any arm.** This rubric lives in `rubrics/`, one directory apart from `prompts/`. Each tool receives the contents of its prompt file and nothing else — not this repository, not this rubric, not the other prompts. The repository is the study's control plane, read by the people running it and never handed to a tool.
 
 **Problem set:** P6 — Apache estate, large codebase, large initiative
-**Source brief:** `blitzyscale/large/apache-2b-security-remediation.md`
+**Prompt:** `prompts/P6-apache-security-remediation.md`
 **Weights sum:** 1.00 · **Item count:** four sections fixed; the finding set arrives from ingestion
 **Frozen:** applied at freeze · **Author of record:** named at freeze; must operate no run on this problem set
 

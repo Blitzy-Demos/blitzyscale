@@ -1,10 +1,10 @@
 # P5 — Apache Estate Connectivity: Grading Rubric
 
-**SEALED. Not shared with any arm.** Rubrics live in `rubrics/`, one directory apart from `prompts/`, so that sharing or zipping the prompts cannot sweep the rubrics in with them. Share `prompts/` by path, never the repository root.
+**Not delivered to any arm.** This rubric lives in `rubrics/`, one directory apart from `prompts/`. Each tool receives the contents of its prompt file and nothing else — not this repository, not this rubric, not the other prompts. The repository is the study's control plane, read by the people running it and never handed to a tool.
 
 **Problem set:** P5 — Apache estate, large codebase, small initiative
-**Source brief:** `blitzyscale/large/apache-2a-connectivity-service.md`
-**Weights sum:** 1.00 · **Item count:** six sections fixed; the 20–40 scenarios distribute within them
+**Prompt:** `prompts/P5-apache-connectivity.md`
+**Weights sum:** 1.00 · **Item count:** six sections fixed; thirty scenarios distribute within them
 **Frozen:** applied at freeze · **Author of record:** named at freeze; must operate no run on this problem set
 
 ## Why the four invariants carry 0.65

@@ -1,9 +1,9 @@
 # P3 — MUMPS Scheduling Port: Grading Rubric
 
-**SEALED. Not shared with any arm.** Rubrics live in `rubrics/`, one directory apart from `prompts/`, so that sharing or zipping the prompts cannot sweep the rubrics in with them. Share `prompts/` by path, never the repository root.
+**Not delivered to any arm.** This rubric lives in `rubrics/`, one directory apart from `prompts/`. Each tool receives the contents of its prompt file and nothing else — not this repository, not this rubric, not the other prompts. The repository is the study's control plane, read by the people running it and never handed to a tool.
 
 **Problem set:** P3 — MUMPS VistA, medium codebase, small initiative
-**Source brief:** `blitzyscale/medium/mumps-1a-service-migration.md`
+**Prompt:** `prompts/P3-mumps-scheduling.md`
 **Weights sum:** 1.00 · **Item count:** structural now, final once the corpus is captured
 **Frozen:** applied at freeze · **Author of record:** named at freeze; must operate no run on this problem set
 
